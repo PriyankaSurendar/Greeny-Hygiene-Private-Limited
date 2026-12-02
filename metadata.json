@@ -1,0 +1,6 @@
+{
+  "name": "Greeny Hygiene Private Limited",
+  "description": "ISO-certified international manufacturer and bulk exporter of sustainable sanitary pads, plant-based diapers, biodegradable wet wipes, bamboo tissue, and medical disposables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
